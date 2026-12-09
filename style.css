@@ -1,0 +1,350 @@
+* {
+    box-sizing:border-box
+}
+body {
+    margin:0;
+    background:#e8f1e3;
+    color:#19251d;
+    font-family:"DM Sans",sans-serif
+}
+.page {
+    max-width:1400px;
+    margin:auto;
+    min-height:100vh;
+    background:linear-gradient(110deg,#dff0e1,#faf5e9);
+    padding-bottom:15px
+}
+header {
+    height:68px;
+    display:flex;
+    align-items:center;
+    padding:0 6%;
+    gap:20px;
+    background:#ffffffb8;
+    border-bottom:1px solid #fff
+}
+.logo {
+    font-weight:800;
+    color:#245438;
+    text-decoration:none;
+    white-space:nowrap
+}
+header input {
+    margin:auto;
+    width:min(420px,50%);
+    border:0;
+    background:#f1f4f0;
+    border-radius:25px;
+    padding:11px 15px;
+    font:inherit;
+    outline-color:#29965c
+}
+header button {
+    border:0;
+    border-radius:25px;
+    background:#e2f2e3;
+    padding:10px 16px;
+    color:#237348;
+    cursor:pointer
+}
+.intro {
+    padding:32px 6% 12px
+}
+.intro small {
+    color:#459564;
+    font-weight:700
+}
+.intro h1 {
+    font-size:clamp(2rem,4vw,3.5rem);
+    letter-spacing:-1.5px;
+    margin:8px 0
+}
+.intro p {
+    color:#647269;
+    margin:0
+}
+nav {
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+    padding:20px 6% 25px
+}
+nav button {
+    border:1px solid #e5e8de;
+    background:#fffdf7;
+    border-radius:24px;
+    padding:10px 15px;
+    font:600 .82rem inherit;
+    color:#3f4b42;
+    cursor:pointer
+}
+nav button.active {
+    background:#29965c;
+    color:#fff
+}
+.section {
+    padding:0 6% 38px
+}
+.section h2 {
+    font-size:1.1rem;
+    display:flex;
+    justify-content:space-between
+}
+.section h2 a {
+    font-size:.75rem;
+    color:#29965c;
+    cursor:pointer
+}
+.grid {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:15px
+}
+.card {
+    border-radius:15px;
+    background:#fffdf9;
+    overflow:hidden;
+    border:1px solid #e8e8df;
+    box-shadow:0 5px 15px #243c2810
+}
+.card img {
+    width:100%;
+    height:160px;
+    object-fit:cover
+}
+.content {
+    padding:12px
+}
+.content h3 {
+    margin:0;
+    font-size:.9rem
+}
+.meta {
+    font-size:.7rem;
+    color:#879187;
+    margin:7px 0
+}
+.bottomrow {
+    display:flex;
+    justify-content:space-between;
+    align-items:center
+}
+.price {
+    font-weight:800;
+    color:#25814f
+}
+.add {
+    background:#29965c;
+    color:white;
+    border:0;
+    border-radius:50%;
+    width:30px;
+    height:30px;
+    font-size:1.2rem;
+    cursor:pointer
+}
+.discover {
+    margin:0 6% 28px;
+    border-radius:23px;
+    padding:25px 32px;
+    background:linear-gradient(110deg,#d7edda,#f7efdc);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px
+}
+.discover small {
+    font-size:.68rem;
+    font-weight:800;
+    color:#4c9964
+}
+.discover h2 {
+    font-size:2rem;
+    margin:8px 0
+}
+.discover p {
+    color:#718074;
+    font-size:.85rem
+}
+.discover>a {
+    white-space:nowrap;
+    background:#29965c;
+    color:#fff;
+    text-decoration:none;
+    padding:13px 19px;
+    border-radius:25px;
+    font-size:.8rem;
+    font-weight:700
+}
+footer {
+    text-align:center;
+    color:#7c897d;
+    font-size:.78rem;
+    padding:20px
+}
+#shade {
+    display:none;
+    position:fixed;
+    inset:0;
+    background:#15271c88;
+    z-index:5
+}
+#shade.show {
+    display:block
+}
+#drawer {
+    position:fixed;
+    right:-430px;
+    top:0;
+    width:min(420px,100%);
+    height:100dvh;
+    background:#fffdf8;
+    z-index:6;
+    padding:22px;
+    display:flex;
+    flex-direction:column;
+    transition:right .25s
+}
+#drawer.open {
+    right:0
+}
+.drawerhead {
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px solid #e8e9df;
+    padding-bottom:12px
+}
+.drawerhead h2 {
+    margin:0
+}
+.drawerhead button {
+    border:0;
+    background:none;
+    cursor:pointer
+}
+.item {
+    display:flex;
+    gap:10px;
+    align-items:center;
+    padding:12px 0;
+    border-bottom:1px solid #e8e9df
+}
+.item img {
+    width:55px;
+    height:55px;
+    object-fit:cover;
+    border-radius:10px
+}
+.iteminfo {
+    flex:1;
+    font-size:.83rem;
+    font-weight:700
+}
+.iteminfo small {
+    display:block;
+    color:#29965c;
+    margin-top:5px
+}
+.qty {
+    display:flex;
+    gap:6px;
+    align-items:center
+}
+.qty button {
+    border:1px solid #e8e9df;
+    background:#fff;
+    border-radius:6px;
+    padding:3px 7px;
+    cursor:pointer
+}
+.bottom {
+    margin-top:auto;
+    border-top:1px solid #e8e9df;
+    padding-top:15px
+}
+.total {
+    display:flex;
+    justify-content:space-between;
+    font-weight:800
+}
+.checkout {
+    width:100%;
+    margin-top:15px;
+    border:0;
+    background:#29965c;
+    color:#fff;
+    border-radius:24px;
+    padding:13px;
+    font-weight:700;
+    cursor:pointer
+}
+.bottom p {
+    text-align:center;
+    color:#899189;
+    font-size:.72rem
+}
+@media(max-width:850px) {
+    .grid {
+        grid-template-columns:repeat(3,1fr)
+    }
+}
+@media(max-width:600px) {
+    header {
+        height:60px;
+        padding:0 14px;
+        gap:9px
+    }
+    .logo {
+        font-size:.9rem
+    }
+    header input {
+        width:auto;
+        flex:1;
+        min-width:0
+    }
+    .intro {
+        padding:25px 18px 12px
+    }
+    .intro h1 {
+        font-size:2.1rem
+    }
+    .intro p {
+        font-size:.82rem
+    }
+    nav {
+        padding:15px 18px 22px;
+        gap:7px
+    }
+    nav button {
+        padding:8px 11px;
+        font-size:.75rem
+    }
+    .section {
+        padding:0 18px 28px
+    }
+    .grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:11px
+    }
+    .card img {
+        height:120px
+    }
+    .content {
+        padding:10px
+    }
+    .content h3 {
+        font-size:.82rem
+    }
+    .discover {
+        margin:0 18px 25px;
+        padding:20px;
+        flex-direction:column;
+        align-items:flex-start
+    }
+    .discover h2 {
+        font-size:1.7rem
+    }
+    .discover>a {
+        align-self:flex-start
+    }
+}

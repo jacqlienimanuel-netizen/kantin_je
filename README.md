@@ -1,0 +1,1 @@
+# KANTINKU customer website\nUpload index.html, style.css, script.js to repository root then enable GitHub Pages in Settings > Pages. Replace demo WhatsApp number 6281234567890 in script.js.

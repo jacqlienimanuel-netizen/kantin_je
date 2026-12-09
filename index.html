@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KANTINKU | Food on your Campus</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <header>
+            <a class="logo" href="#">
+                ● KANTINKU
+            </a>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="⌕ Search for food..."
+            >
+
+            <button onclick="cartOpen()">
+                🛒
+                <span id="count">0</span>
+            </button>
+        </header>
+
+        <!-- INTRO -->
+        <section class="intro">
+            <small>Halo, mahasiswa! 👋</small>
+
+            <h1>Food on your Campus</h1>
+
+            <p>
+                Makanan enak, harga bersahabat,
+                dekat dengan kelasmu.
+            </p>
+        </section>
+
+        <!-- KATEGORI MENU -->
+        <nav id="cats">
+
+            <button class="active" data-cat="Semua">
+                🍃 Semua
+            </button>
+
+            <button data-cat="Makanan">
+                🍔 Makanan
+            </button>
+
+            <button data-cat="Minuman">
+                🥤 Minuman
+            </button>
+
+            <button data-cat="Camilan">
+                🍰 Camilan
+            </button>
+
+        </nav>
+
+        <!-- BEST SELLERS -->
+        <section class="section">
+
+            <h2>
+                Best Sellers
+
+                <a onclick="category = 'Semua'; render()">
+                </a>
+            </h2>
+
+            <div id="grid" class="grid"></div>
+
+        </section>
+
+        <!-- DISCOVER MENU -->
+        <section class="discover">
+
+            <div>
+                <small>LAPAR DI TENGAH KULIAH?</small>
+
+                <h2>
+                    Discover your
+                    <br>
+                    new favorite.
+                </h2>
+
+                <p>
+                    Temukan menu tenant favorit
+                    di area kampus.
+                </p>
+            </div>
+
+            <a href="#grid">
+                Jelajahi Menu →
+            </a>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            © 2026 KANTINKU · Teman lapar di area kampus ♡
+        </footer>
+
+    </div>
+
+    <!-- OVERLAY KERANJANG -->
+    <div
+        id="shade"
+        onclick="cartOpen(false)">
+    </div>
+
+    <!-- DRAWER KERANJANG -->
+    <aside id="drawer">
+
+        <div class="drawerhead">
+
+            <h2>Keranjang kamu</h2>
+
+            <button onclick="cartOpen(false)">
+                ✕
+            </button>
+
+        </div>
+
+        <!-- DAFTAR ITEM KERANJANG -->
+        <div id="items"></div>
+
+        <!-- TOTAL DAN CHECKOUT -->
+        <div class="bottom">
+
+            <div class="total">
+                Total
+                <b id="total">Rp0</b>
+            </div>
+
+            <button
+                class="checkout"
+                onclick="checkout()">
+                Pesan via WhatsApp →
+            </button>
+
+            <p>
+                Pesanan dikonfirmasi langsung oleh tenant.
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
